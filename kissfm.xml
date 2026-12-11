@@ -4,15 +4,6 @@
     <display-name>KISS FM Algarve</display-name>
     <icon src="https://kissfm.pt/player/player_logo.png"/>
   </channel>
-  <programme start="20261210080000 +0000" stop="20261210120000 +0000" channel="kissfm.algarve">
-    <title lang="pt">Breakfast Show</title>
-  </programme>
-  <programme start="20261210120000 +0000" stop="20261210160000 +0000" channel="kissfm.algarve">
-    <title lang="pt">Let’s Do Lunch</title>
-  </programme>
-  <programme start="20261210160000 +0000" stop="20261210200000 +0000" channel="kissfm.algarve">
-    <title lang="pt">Drive Time</title>
-  </programme>
   <programme start="20261211080000 +0000" stop="20261211120000 +0000" channel="kissfm.algarve">
     <title lang="pt">Breakfast Show</title>
   </programme>
@@ -104,6 +95,15 @@
     <title lang="pt">Let’s Do Lunch</title>
   </programme>
   <programme start="20261223160000 +0000" stop="20261223200000 +0000" channel="kissfm.algarve">
+    <title lang="pt">Drive Time</title>
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224120000 +0000" channel="kissfm.algarve">
+    <title lang="pt">Breakfast Show</title>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224160000 +0000" channel="kissfm.algarve">
+    <title lang="pt">Let’s Do Lunch</title>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224200000 +0000" channel="kissfm.algarve">
     <title lang="pt">Drive Time</title>
   </programme>
 </tv>
