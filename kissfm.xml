@@ -4,9 +4,6 @@
     <display-name>KISS FM Algarve</display-name>
     <icon src="https://kissfm.pt/player/player_logo.png"/>
   </channel>
-  <programme start="20261227090000 +0000" stop="20261227130000 +0000" channel="kissfm.algarve">
-    <title lang="pt">Solid Gold Sunday</title>
-  </programme>
   <programme start="20261228080000 +0000" stop="20261228120000 +0000" channel="kissfm.algarve">
     <title lang="pt">Breakfast Show</title>
   </programme>
@@ -105,5 +102,8 @@
   </programme>
   <programme start="20270109220000 +0000" stop="20270110000000 +0000" channel="kissfm.algarve">
     <title lang="pt">GHR</title>
+  </programme>
+  <programme start="20270110090000 +0000" stop="20270110130000 +0000" channel="kissfm.algarve">
+    <title lang="pt">Solid Gold Sunday</title>
   </programme>
 </tv>
